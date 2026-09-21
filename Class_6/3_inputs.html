@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+      html{
+         background-color: antiquewhite;
+      }
+      #topic{
+         text-align: center;
+         color: brown;
+         background-color: aquamarine;
+      }
+      #button{
+         background-color: darkgreen;
+         color: white;
+      }
+      .input{
+         background-color: lightblue;
+      }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <div>
+        <label for="first-name">First-name:</label>
+        <input type="text" id="first-name" placeholder="your first-name"></input>
+        </div>
+     <div>
+        <label for="last-name">Last-name:</label>
+        <input type="text" id="last-name" placeholder="your last-name"></input>
+     </div>
+     <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="you@email"></input>
+     </div>
+     <div>
+        <label for="Campus">Campus:</label>
+        <input type="text" id="Campus" readonly value="Sushant University"></input>
+     </div>
+     <div>
+        <label for="gender">Gender</label>
+        <select id="gender">
+            <option vlaue="male">M</option>
+            <option vlaue="female">F</option>
+            <option vlaue="other">O</option>
+        </select>
+     </div>
+     <div>
+        <label for="mobile">Mobile:</label>
+        <input type="number" id="mobile" placeholder="10-digit number" min="10000000000" max="9999999999" required></input>
+     </div>
+     <div>
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="enter your age" min="0" required></input>
+     </div>
+     <div>
+        <label for="DOB">DOB</label>
+        <input type="date" id="DOB" required></input>
+     </div>
+      <div>
+        <label for="Profile_pic">Profile pic</label>
+        <input type="file" id="Profile_pic" required></input>
+     </div>
+      <div>
+        <button type="submit">Register</button>
+     </div>
+</body>
+</html>
