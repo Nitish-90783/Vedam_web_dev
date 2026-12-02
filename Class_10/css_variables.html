@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --primary:blue;
+            --primary-dark:darkblue;
+            --text:red;
+            --spacing:10px;
+            --radius:8px;
+            --fonts:sans-serif;
+        }
+        body{
+            font-family: var(--fonts);
+            color: var(--text);
+            padding: var(--spacing);
+        }
+        button{
+            background-color: var(--primary);
+            color: white;
+            padding: var(--spacing);
+            border: none;
+            border-radius: var(--radius);
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: var(--primary-dark);
+        }
+        .card{
+            border: 2px solid var(--primary);
+            border-radius: var(--radius);
+            padding: var(--spacing);
+            margin-top: var(--spacing);
+        }
+    </style>
+</head>
+<body>
+    <button>Click Me</button>
+    <div class="card">
+        <h2>Card Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Qui, quam.</p>
+    </div>
+</body>
+</html>
